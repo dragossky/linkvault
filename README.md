@@ -4,7 +4,7 @@ linkvault
 
 A fast, lightweight, self-hosted bookmark and resource manager designed for local networks. LinkVault organizes saved web links into color-coded categories and named profiles while tracking prices, contacts, deadlines, personal observations, and screenshot attachments.
 
-![LinkVault Dashboard Preview](screenshot.png)
+![LinkVault Dashboard Preview](linkvault.png)
 
 ## Features
 
